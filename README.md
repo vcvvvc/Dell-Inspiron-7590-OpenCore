@@ -1,6 +1,6 @@
 # Dell-Inspiron-7590 
 
-**最新OC [Dell Inspiron 7590 1401](https://github.com/vcvvvc/Dell-Inspiron-7590-Sequoia-1401-OpenCore)， 成功驱动GTX1650**
+**前往最新OC仓库 [Dell Inspiron 7590 1401](https://github.com/vcvvvc/Dell-Inspiron-7590-Sequoia-1401-OpenCore)， 成功驱动GTX1650**
 
 ### System Info
 - **Laptop:** Dell Inspiron 7590
